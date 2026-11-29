@@ -24,6 +24,8 @@ const summary = document.querySelector('#dialog-summary');
 const steps = document.querySelector('#dialog-steps');
 const note = document.querySelector('#release-note');
 const download = document.querySelector('#download-file');
+const variantsBox = document.querySelector('#release-variants');
+const variantLinks = document.querySelector('#variant-links');
 const checksum = document.querySelector('#release-checksum');
 let trigger;
 
@@ -70,17 +72,35 @@ for (const button of document.querySelectorAll('[data-platform]')) {
     checksum.hidden = !release;
     checksum.open = false;
     if (release) {
-      note.textContent = `Version ${release.version}`;
+      note.textContent = release.size ? `Version ${release.version} · ${release.size}` : `Version ${release.version}`;
       checksum.querySelector('code').textContent = release.sha256.toLowerCase();
       download.textContent = `Download for ${platform.name}`;
       download.href = release.url;
       download.download = '';
+      const validVariants = Array.isArray(release.variants)
+        ? release.variants.map((v) => verifiedRelease(v, id)).filter(Boolean)
+        : [];
+      if (variantsBox && variantLinks) {
+        variantsBox.hidden = validVariants.length === 0;
+        variantLinks.replaceChildren(...validVariants.map((variant) => {
+          const link = document.createElement('a');
+          link.className = 'variant-link';
+          link.textContent = variant.label;
+          link.href = variant.url;
+          link.download = '';
+          return link;
+        }));
+      }
     } else {
       note.textContent = 'The installer for this device is still pending.';
       checksum.querySelector('code').textContent = '';
       download.textContent = 'Download JohhnySines';
       download.removeAttribute('href');
       download.removeAttribute('download');
+      if (variantsBox && variantLinks) {
+        variantsBox.hidden = true;
+        variantLinks.replaceChildren();
+      }
     }
     dialog.showModal();
   });

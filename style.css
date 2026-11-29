@@ -64,6 +64,11 @@ dialog li{padding-block:3px}
 .dialog-close{position:absolute;top:15px;right:15px;width:34px;height:34px;background:#2a2832;border:0;border-radius:7px;font-size:1.4rem;line-height:1}
 .release-note{color:var(--accent);font-size:.93rem;margin-block:15px 0}
 dialog .primary{margin-top:18px}
+.release-variants{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.variants-title{font-size:.84rem;color:var(--muted);margin-bottom:8px}
+.variant-links{display:flex;flex-direction:column;gap:7px}
+.variant-link{display:block;padding:8px 12px;border-radius:8px;background:#22212a;border:1px solid #383642;font-size:.86rem;font-weight:600;color:var(--ink)}
+.variant-link:hover{background:#332a2a;border-color:#a47351}
 dialog details{margin-top:13px;color:var(--muted);font-size:.87rem}
 dialog code{overflow-wrap:anywhere}
 @media(max-width:880px){.wrap{width:calc(100% - 52px)}.hero{gap:20px;min-height:400px}.platform{padding:17px}.platforms{gap:10px}}
