@@ -72,11 +72,15 @@ for (const button of document.querySelectorAll('[data-platform]')) {
     if (release) {
       note.textContent = `Version ${release.version}`;
       checksum.querySelector('code').textContent = release.sha256.toLowerCase();
+      download.textContent = `Download for ${platform.name}`;
       download.href = release.url;
+      download.download = '';
     } else {
       note.textContent = 'The installer for this device is still pending.';
       checksum.querySelector('code').textContent = '';
+      download.textContent = 'Download JohhnySines';
       download.removeAttribute('href');
+      download.removeAttribute('download');
     }
     dialog.showModal();
   });
