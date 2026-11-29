@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Choose your device and install JohhnySines for Windows, Android TV, or Android phones.">
+  <meta name="theme-color" content="#101014">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>JohhnySines — Download</title>
+  <link rel="icon" href="./favicon.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./releases.js"></script>
+  <script defer src="./download.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="./" aria-label="JohhnySines home"><span class="mark" aria-hidden="true"></span><span>JohhnySines</span></a>
+    <nav aria-label="Main"><a class="header-link" href="#downloads">Downloads</a></nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Your screen.<br><em>Your cinema.</em></h1>
+        <p>Find your next movie or series on your Windows PC, Android TV, or Android phone.</p>
+        <a class="primary" href="#downloads">Choose your device</a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="screen">
+          <div class="screen-top"><span class="mark mini"></span><b>JohhnySines</b></div>
+          <div class="screen-art"><div><small>FEATURED</small><strong>After the<br>Ember</strong></div></div>
+          <div class="screen-strip"><span></span><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="downloads" class="download-section" aria-labelledby="download-title">
+      <div class="section-heading">
+        <div><h2 id="download-title">Download JohhnySines</h2><p>Choose the device you want to install it on.</p></div>
+      </div>
+      <div class="platforms">
+        <article class="platform">
+          <div class="device-label"><span class="device-icon windows" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Desktop</div>
+          <h3>Windows</h3><p>A resizable layout with a sidebar and keyboard-friendly browsing.</p>
+          <div class="platform-action"><button type="button" data-platform="windows">Windows install details</button></div>
+        </article>
+        <article class="platform">
+          <div class="device-label"><span class="device-icon television" aria-hidden="true"></span> Big screen</div>
+          <h3>Android TV</h3><p>Large text, landscape browsing, and controls that work with your remote.</p>
+          <div class="platform-action"><button type="button" data-platform="android-tv">Android TV install details</button></div>
+        </article>
+        <article class="platform">
+          <div class="device-label"><span class="device-icon phone" aria-hidden="true"></span> Mobile</div>
+          <h3>Android phone</h3><p>A touch layout with bottom navigation for browsing on your phone.</p>
+          <div class="platform-action"><button type="button" data-platform="android-mobile">Android phone install details</button></div>
+        </article>
+      </div>
+      <noscript><p class="release-note">Enable JavaScript to view the install details for each device.</p></noscript>
+    </section>
+  </main>
+  <footer class="site-footer wrap">
+    <a class="brand" href="./" aria-label="JohhnySines home"><span class="mark mini" aria-hidden="true"></span><span>JohhnySines</span></a>
+  </footer>
+
+  <dialog id="install-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" aria-label="Close install details" type="button">×</button>
+    <h2 id="dialog-title"></h2>
+    <p id="dialog-summary"></p>
+    <ol id="dialog-steps"></ol>
+    <p id="release-note" class="release-note"></p>
+    <a id="download-file" class="primary" hidden>Download JohhnySines</a>
+    <details id="release-checksum" hidden><summary>SHA-256 checksum</summary><code></code></details>
+  </dialog>
+</body>
+</html>

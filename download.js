@@ -1,0 +1,76 @@
+'use strict';
+
+const platforms = Object.freeze({
+  windows: {
+    name: 'Windows',
+    summary: 'For Windows PCs with a mouse and keyboard.',
+    steps: ['Download the Windows package.', 'Open the package and follow its installation instructions.', 'Launch JohhnySines from Windows.'],
+  },
+  'android-tv': {
+    name: 'Android TV',
+    summary: 'For Android TV and Google TV devices with a remote.',
+    steps: ['Download the Android TV APK.', 'Open the APK with your TV’s trusted installer. Your TV may ask you to allow installs from that installer.', 'Open JohhnySines from the TV apps screen.'],
+  },
+  'android-mobile': {
+    name: 'Android phone',
+    summary: 'For Android phones and tablets.',
+    steps: ['Download the Android phone APK on your device.', 'Open the APK from Downloads and follow Android’s install prompt.', 'Open JohhnySines from your apps.'],
+  },
+});
+
+const dialog = document.querySelector('#install-dialog');
+const title = document.querySelector('#dialog-title');
+const summary = document.querySelector('#dialog-summary');
+const steps = document.querySelector('#dialog-steps');
+const note = document.querySelector('#release-note');
+const download = document.querySelector('#download-file');
+const checksum = document.querySelector('#release-checksum');
+let trigger;
+
+function verifiedRelease(release) {
+  if (!release || typeof release.url !== 'string' || !/^[\dA-F]{64}$/i.test(release.sha256)) return null;
+  if (typeof release.version !== 'string' || !/^v?\d+\.\d+\.\d+(?:[-+][\w.-]+)?$/.test(release.version)) return null;
+  try {
+    const url = new URL(release.url, window.location.href);
+    const localArtifact = /^\.\/downloads\/[\w.-]+\.(?:exe|zip|apk)$/i.test(release.url);
+    const githubArtifact = url.protocol === 'https:' && url.hostname === 'github.com' &&
+      !url.username && !url.password && !url.port && !url.search && !url.hash &&
+      /^\/[\w.-]+\/[\w.-]+\/releases\/download\/[\w.+-]+\/[\w.-]+\.(?:exe|zip|apk)$/i.test(url.pathname);
+    return localArtifact || githubArtifact ? { ...release, url: url.href } : null;
+  } catch {
+    return null;
+  }
+}
+
+for (const button of document.querySelectorAll('[data-platform]')) {
+  const id = button.dataset.platform;
+  const platform = platforms[id];
+  const release = verifiedRelease(window.johhnySinesReleases?.[id]);
+  if (release) button.textContent = `Download for ${platform.name}`;
+  button.addEventListener('click', () => {
+    trigger = button;
+    title.textContent = platform.name;
+    summary.textContent = platform.summary;
+    steps.replaceChildren(...platform.steps.map((line) => {
+      const item = document.createElement('li');
+      item.textContent = line;
+      return item;
+    }));
+    download.hidden = !release;
+    checksum.hidden = !release;
+    checksum.open = false;
+    if (release) {
+      note.textContent = `Version ${release.version}`;
+      checksum.querySelector('code').textContent = release.sha256.toLowerCase();
+      download.href = release.url;
+    } else {
+      note.textContent = 'The installer for this device is still pending.';
+      checksum.querySelector('code').textContent = '';
+      download.removeAttribute('href');
+    }
+    dialog.showModal();
+  });
+}
+
+dialog.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
+dialog.addEventListener('close', () => trigger?.focus());
