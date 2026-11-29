@@ -27,15 +27,17 @@ const download = document.querySelector('#download-file');
 const checksum = document.querySelector('#release-checksum');
 let trigger;
 
-function verifiedRelease(release) {
+function verifiedRelease(release, platformId) {
   if (!release || typeof release.url !== 'string' || !/^[\dA-F]{64}$/i.test(release.sha256)) return null;
   if (typeof release.version !== 'string' || !/^v?\d+\.\d+\.\d+(?:[-+][\w.-]+)?$/.test(release.version)) return null;
   try {
     const url = new URL(release.url, window.location.href);
+    const isInstaller = platformId === 'windows' ? /\.(?:exe|zip)$/i : /\.apk$/i;
+    if (!isInstaller.test(url.pathname)) return null;
     const localArtifact = /^\.\/downloads\/[\w.-]+\.(?:exe|zip|apk)$/i.test(release.url);
     const githubArtifact = url.protocol === 'https:' && url.hostname === 'github.com' &&
       !url.username && !url.password && !url.port && !url.search && !url.hash &&
-      /^\/[\w.-]+\/[\w.-]+\/releases\/download\/[\w.+-]+\/[\w.-]+\.(?:exe|zip|apk)$/i.test(url.pathname);
+      /^\/sanplawir\/johhnysines\/releases\/download\/[\w.+-]+\/[\w.-]+\.(?:exe|zip|apk)$/i.test(url.pathname);
     return localArtifact || githubArtifact ? { ...release, url: url.href } : null;
   } catch {
     return null;
@@ -45,8 +47,16 @@ function verifiedRelease(release) {
 for (const button of document.querySelectorAll('[data-platform]')) {
   const id = button.dataset.platform;
   const platform = platforms[id];
-  const release = verifiedRelease(window.johhnySinesReleases?.[id]);
-  if (release) button.textContent = `Download for ${platform.name}`;
+  const release = verifiedRelease(window.johhnySinesReleases?.[id], id);
+  if (release) {
+    const direct = document.createElement('a');
+    direct.className = 'platform-download';
+    direct.textContent = `Download for ${platform.name}`;
+    direct.href = release.url;
+    direct.download = '';
+    button.before(direct);
+    button.classList.add('install-help');
+  }
   button.addEventListener('click', () => {
     trigger = button;
     title.textContent = platform.name;

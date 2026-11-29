@@ -56,8 +56,11 @@ h2{font-size:clamp(1.65rem,3.2vw,2.65rem);font-weight:730;line-height:1.1;letter
 .platform h3{font-size:1.43rem;line-height:1.15;font-weight:730;letter-spacing:-.047em}
 .platform p{color:var(--muted);font-size:.96rem;margin:8px 0 19px;max-width:34ch}
 .platform-action{margin-top:auto;width:100%}
-.platform button{width:100%;min-height:42px;text-align:start;background:#22212a;border:1px solid #383642;padding:8px 12px;border-radius:8px;font-size:.9rem;font-weight:655}
+.platform button,.platform-download{display:block;width:100%;min-height:42px;text-align:start;background:#22212a;border:1px solid #383642;padding:8px 12px;border-radius:8px;font-size:.9rem;font-weight:655}
 .platform button:hover{background:#332a2a;border-color:#a47351}
+.platform-download{display:flex;align-items:center;color:var(--accent-ink);background:var(--accent);border-color:transparent}
+.platform-download:hover{background:#ffd199}
+.platform .install-help{margin-top:8px}
 .site-footer{border-top:1px solid var(--line);min-height:76px;color:var(--muted)}
 .site-footer .brand{font-size:1rem}
 dialog{position:fixed;width:min(485px,calc(100% - 32px));max-height:calc(100% - 32px);color:var(--ink);background:var(--panel);border:1px solid #54505a;padding:27px;border-radius:15px;box-shadow:0 16px 80px #000a}
