@@ -34,7 +34,7 @@ h1 em{font-weight:400;color:var(--accent)}
 .section-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:23px}
 h2{font-size:clamp(1.65rem,3.2vw,2.65rem);font-weight:730;line-height:1.1;letter-spacing:-.055em}
 .section-heading p{color:var(--muted);margin-top:9px}
-.platforms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.platforms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
 .platform{position:relative;min-width:0;display:flex;flex-direction:column;align-items:flex-start;padding:23px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
 .platform:focus-within,.platform:hover{border-color:#8f6750}
 .device-label{display:flex;align-items:center;gap:10px;color:var(--accent);font-size:.86rem;font-weight:660;margin-bottom:19px}
@@ -45,6 +45,9 @@ h2{font-size:clamp(1.65rem,3.2vw,2.65rem);font-weight:730;line-height:1.1;letter
 .device-icon.television::after{content:"";position:absolute;left:4px;right:4px;bottom:-5px;height:1.5px;background:currentColor}
 .device-icon.phone{height:20px;width:12px;margin-inline:3px 4px;border:1.5px solid currentColor;border-radius:3px}
 .device-icon.phone::after{content:"";position:absolute;left:3px;right:3px;bottom:2px;height:1px;background:currentColor}
+.device-icon.apple{height:19px;width:14px;margin-inline:2px 3px;border:1.5px solid currentColor;border-radius:4px}
+.device-icon.apple::before{content:"";position:absolute;left:4px;right:4px;top:2px;height:1.5px;background:currentColor;border-radius:1px}
+.device-icon.apple::after{content:"";position:absolute;left:4px;right:4px;bottom:2px;height:1.5px;background:currentColor;border-radius:1px}
 .platform h3{font-size:1.43rem;line-height:1.15;font-weight:730;letter-spacing:-.047em}
 .platform p{color:var(--muted);font-size:.96rem;margin:8px 0 19px;max-width:34ch}
 .platform-action{margin-top:auto;width:100%}
@@ -71,6 +74,7 @@ dialog .primary{margin-top:18px}
 .variant-link:hover{background:#332a2a;border-color:#a47351}
 dialog details{margin-top:13px;color:var(--muted);font-size:.87rem}
 dialog code{overflow-wrap:anywhere}
+@media(max-width:1040px){.platforms{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:880px){.wrap{width:calc(100% - 52px)}.hero{gap:20px;min-height:400px}.platform{padding:17px}.platforms{gap:10px}}
 @media(max-width:660px){.wrap{width:calc(100% - 36px)}.site-header{min-height:63px}.hero{grid-template-columns:1fr;gap:26px;padding:43px 0 36px}.hero-copy p{margin:20px 0}.hero-visual .screen{transform:none}.download-section{padding:27px 0 39px}.platforms{grid-template-columns:1fr;gap:11px}.platform{padding:19px}.device-label{margin-bottom:11px}.platform p{max-width:unset}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

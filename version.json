@@ -1,0 +1,30 @@
+{
+  "windows": {
+    "version": "0.1.2",
+    "buildNumber": 3,
+    "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.2/JohhnySines-Windows-x64-Setup-0.1.2.exe",
+    "sha256": "bcbb41d60547c34893b0e654b81cfef100039a4c0f94ff9c019d1193d9416086",
+    "notes": "- Blocked automatic browser verification popups during source search\n- Instant next-episode playback for series marathons (prefetched & cached sources)\n- Redesigned Android TV player panel with left tab rail and pinned Subtitle/Audio Sync\n- Added built-in in-app update notifier with one-click download, verify, install & restart"
+  },
+  "android": {
+    "version": "0.1.2",
+    "buildNumber": 3,
+    "notes": "- Blocked automatic browser verification popups during source search\n- Instant next-episode playback for series marathons (prefetched & cached sources)\n- Redesigned Android TV player panel with left tab rail and pinned Subtitle/Audio Sync\n- Added built-in in-app update notifier with one-click download & install",
+    "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.2/JohhnySines-Android-v0.1.2.apk",
+    "sha256": "88ccf90ba79d583e2dccfad5aea1fc9018b6c19cd0b21297c88b389e88f24692",
+    "apks": {
+      "arm64-v8a": {
+        "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.2/JohhnySines-Android-arm64-v0.1.2.apk",
+        "sha256": "8221123e7b75d15585d3e1a514c6ac31f377a78f0521de5f6a4d71900e463b87"
+      },
+      "armeabi-v7a": {
+        "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.2/JohhnySines-Android-armv7-v0.1.2.apk",
+        "sha256": "b4c73608d229e1719b46e0ee02db36a37e2f6557fbc9921aceb4a352d1706eda"
+      },
+      "universal": {
+        "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.2/JohhnySines-Android-v0.1.2.apk",
+        "sha256": "88ccf90ba79d583e2dccfad5aea1fc9018b6c19cd0b21297c88b389e88f24692"
+      }
+    }
+  }
+}

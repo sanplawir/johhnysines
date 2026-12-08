@@ -16,6 +16,15 @@ const platforms = Object.freeze({
     summary: 'For Android phones and tablets.',
     steps: ['Download the Android phone APK on your device.', 'Open the APK from Downloads and follow Android’s install prompt.', 'Open JohhnySines from your apps.'],
   },
+  ios: {
+    name: 'iOS',
+    summary: 'For iPhone and iPad running iOS 15.6 or later.',
+    steps: [
+      'Download the JohhnySines iOS IPA (or tap Direct Install when an Enterprise signing certificate is configured).',
+      'Install it using SideStore, AltStore, Sideloadly, ESign, or TrollStore.',
+      'Open Settings → General → VPN & Device Management, trust the developer profile, and launch JohhnySines from your Home Screen.',
+    ],
+  },
 });
 
 const dialog = document.querySelector('#install-dialog');
@@ -30,16 +39,24 @@ const checksum = document.querySelector('#release-checksum');
 let trigger;
 
 function verifiedRelease(release, platformId) {
-  if (!release || typeof release.url !== 'string' || !/^[\dA-F]{64}$/i.test(release.sha256)) return null;
+  if (!release || typeof release.url !== 'string') return null;
   if (typeof release.version !== 'string' || !/^v?\d+\.\d+\.\d+(?:[-+][\w.-]+)?$/.test(release.version)) return null;
+  if (platformId === 'ios' && /^itms-services:\/\/\?action=download-manifest&url=https:\/\/sanplawir\.github\.io\/johhnysines\/[\w./-]+\.plist$/i.test(release.url)) {
+    return { ...release, isOta: true };
+  }
+  if (!/^[\dA-F]{64}$/i.test(release.sha256)) return null;
   try {
     const url = new URL(release.url, window.location.href);
-    const isInstaller = platformId === 'windows' ? /\.(?:exe|zip)$/i : /\.apk$/i;
+    const isInstaller = platformId === 'windows'
+      ? /\.(?:exe|zip)$/i
+      : platformId === 'ios'
+      ? /\.ipa$/i
+      : /\.apk$/i;
     if (!isInstaller.test(url.pathname)) return null;
-    const localArtifact = /^\.\/downloads\/[\w.-]+\.(?:exe|zip|apk)$/i.test(release.url);
+    const localArtifact = /^\.\/downloads\/[\w.-]+\.(?:exe|zip|apk|ipa)$/i.test(release.url);
     const githubArtifact = url.protocol === 'https:' && url.hostname === 'github.com' &&
       !url.username && !url.password && !url.port && !url.search && !url.hash &&
-      /^\/sanplawir\/johhnysines\/releases\/download\/[\w.+-]+\/[\w.-]+\.(?:exe|zip|apk)$/i.test(url.pathname);
+      /^\/sanplawir\/johhnysines\/releases\/download\/[\w.+-]+\/[\w.-]+\.(?:exe|zip|apk|ipa)$/i.test(url.pathname);
     return localArtifact || githubArtifact ? { ...release, url: url.href } : null;
   } catch {
     return null;
@@ -53,9 +70,9 @@ for (const button of document.querySelectorAll('[data-platform]')) {
   if (release) {
     const direct = document.createElement('a');
     direct.className = 'platform-download';
-    direct.textContent = `Download for ${platform.name}`;
+    direct.textContent = release.isOta ? `Install on ${platform.name}` : `Download for ${platform.name}`;
     direct.href = release.url;
-    direct.download = '';
+    if (!release.isOta) direct.download = '';
     button.before(direct);
     button.classList.add('install-help');
   }
@@ -69,14 +86,18 @@ for (const button of document.querySelectorAll('[data-platform]')) {
       return item;
     }));
     download.hidden = !release;
-    checksum.hidden = !release;
+    checksum.hidden = !release || !release.sha256;
     checksum.open = false;
     if (release) {
       note.textContent = release.size ? `Version ${release.version} · ${release.size}` : `Version ${release.version}`;
-      checksum.querySelector('code').textContent = release.sha256.toLowerCase();
-      download.textContent = `Download for ${platform.name}`;
+      checksum.querySelector('code').textContent = (release.sha256 || '').toLowerCase();
+      download.textContent = release.isOta ? `Install on ${platform.name}` : `Download for ${platform.name}`;
       download.href = release.url;
-      download.download = '';
+      if (release.isOta) {
+        download.removeAttribute('download');
+      } else {
+        download.download = '';
+      }
       const validVariants = Array.isArray(release.variants)
         ? release.variants.map((v) => verifiedRelease(v, id)).filter(Boolean)
         : [];
