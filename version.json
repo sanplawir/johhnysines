@@ -26,5 +26,12 @@
         "sha256": "88ccf90ba79d583e2dccfad5aea1fc9018b6c19cd0b21297c88b389e88f24692"
       }
     }
+  },
+  "ios": {
+    "version": "0.1.2",
+    "buildNumber": 3,
+    "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.2/JohhnySines-iOS-v0.1.2.ipa",
+    "sha256": "c258273780c41b9b71594becfe6d2d7093badcf5f9d9e5e6be80a6a2c859e223",
+    "notes": "- Initial JohhnySines iOS build (iOS 15.6+, VLC + CloudStream extensions)\n- Blocked automatic browser verification popups during source search\n- Instant next-episode playback for series marathons"
   }
 }

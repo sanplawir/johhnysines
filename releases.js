@@ -46,5 +46,10 @@ window.johhnySinesReleases = Object.freeze({
       }),
     ]),
   }),
-  ios: null,
+  ios: Object.freeze({
+    version: '0.1.2',
+    size: '71 MB',
+    url: 'https://github.com/sanplawir/johhnysines/releases/download/v0.1.2/JohhnySines-iOS-v0.1.2.ipa',
+    sha256: 'c258273780c41b9b71594becfe6d2d7093badcf5f9d9e5e6be80a6a2c859e223',
+  }),
 });
