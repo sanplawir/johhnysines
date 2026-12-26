@@ -28,10 +28,10 @@
     }
   },
   "ios": {
-    "version": "0.1.3",
-    "buildNumber": 4,
-    "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.3/JohhnySines-iOS-v0.1.3.ipa",
-    "sha256": "f26055e069b85dd2481fac379dc293c7540b36f07348b2906af9ddd4442f90da",
-    "notes": "- True 1-click OnStream-style built-in streaming + optional Torrentio add-ons\n- Live search-as-you-type film & series previews\n- Clean 1-option-per-resolution Sources picker (+ All toggle)"
+    "version": "0.1.5",
+    "buildNumber": 6,
+    "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.5/JohhnySines-iOS-v0.1.5.ipa",
+    "sha256": "942542da9e34ddce8045400dae5148dd75950d1bb02b90b60db16e6a7c0176ba",
+    "notes": "- 16 built-in direct-HTTP streaming sources bundled inside the app (zero-setup install-and-stream)\n- Explore works out of the box without a TMDB API key + 1-click Play Now / episode playback\n- Automatic built-in fallback across Add-ons & plugins"
   }
 }
