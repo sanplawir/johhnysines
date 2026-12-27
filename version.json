@@ -1,37 +1,37 @@
 {
   "windows": {
-    "version": "0.1.5",
-    "buildNumber": 6,
-    "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.5/JohhnySines-Windows-x64-Setup-0.1.5.exe",
-    "sha256": "f7e3609d643d2c6faf1be859faeb617cd60c878014f47eccd3f314cc14f33f74",
-    "notes": "- 16 built-in direct-HTTP streaming sources bundled inside the app (zero-setup install-and-stream)\n- Explore works out of the box without a TMDB API key\n- 1-click Play Now / Play S1 E1 on Explore Details & TV episodes\n- Fixed black-screen recovery, defunct dialog context bugs, and automatic built-in fallback across Add-ons & plugins"
+    "version": "0.1.6",
+    "buildNumber": 7,
+    "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.6/JohhnySines-Windows-x64-Setup-0.1.6.exe",
+    "sha256": "c9fd5c2a9846b873110d22ad63dcb41d710fe8f10d246696722a5c5e4a1014c5",
+    "notes": "- Replaced dead scrapers with 4 live-verified built-in direct-HTTP providers (no Torrentio mixed into 1-click playback)\n- Live reachability verification drops dead/404 links before playback starts and prioritizes Original/English 1080p streams\n- Clean Netflix/OnStream loading screen with an animated progress bar and live percentage until video starts\n- Optional add-ons/plugins remain available without cluttering 1-click playback"
   },
   "android": {
-    "version": "0.1.5",
-    "buildNumber": 6,
-    "notes": "- 16 built-in direct-HTTP streaming sources bundled inside the app (zero-setup install-and-stream)\n- Fixed playback black screens across Home, Explore & Add-ons (Android SurfaceView on-stage, disabled unsupported keepPicture, 5s automatic software-decode/remount/failover recovery)\n- Explore works out of the box without a TMDB API key + 1-click Play Now / episode playback\n- Safer Android TV stream ranking (1080p/720p HLS/MP4 prioritized ahead of 4K DV MKV & non-debrid magnets)",
-    "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.5/JohhnySines-Android-v0.1.5.apk",
-    "sha256": "548819bce52a2fa49264f9705e3661db0da963fb8debdb1aedd7dc59debe41fd",
+    "version": "0.1.6",
+    "buildNumber": 7,
+    "notes": "- Replaced dead scrapers with 4 live-verified built-in direct-HTTP providers (no Torrentio mixed into 1-click playback)\n- Live reachability verification drops dead/404 links before playback starts and prioritizes Android TV-safe Original/English 1080p HLS/MP4 streams\n- Clean Netflix/OnStream loading screen with an animated progress bar and live percentage until video starts\n- Optional add-ons/plugins remain available without cluttering 1-click playback",
+    "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.6/JohhnySines-Android-v0.1.6.apk",
+    "sha256": "2bd0464e2e5254f4f60541b486c811752cc10b9724455b2fe3dd6668c473e1e6",
     "apks": {
       "arm64-v8a": {
-        "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.5/JohhnySines-Android-arm64-v0.1.5.apk",
-        "sha256": "d71a4ef0fb1134068f126d350e8a9d772debd1303f6e46ea2c5e416ab5f4f05d"
+        "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.6/JohhnySines-Android-arm64-v0.1.6.apk",
+        "sha256": "12c39fa75de540aa6f7865eb621cb29bb1e35c7741ff6568d562ff0d78774fde"
       },
       "armeabi-v7a": {
-        "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.5/JohhnySines-Android-armv7-v0.1.5.apk",
-        "sha256": "1f2607ff96c044cf4a9ea87ce16a7e47b0568e200b667345ab45c5c33130dd63"
+        "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.6/JohhnySines-Android-armv7-v0.1.6.apk",
+        "sha256": "b65afe0d007b9e55a04c58b92bc4618ebbda5c7c1f616e5a13b9fbae3b7fbf5c"
       },
       "universal": {
-        "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.5/JohhnySines-Android-v0.1.5.apk",
-        "sha256": "548819bce52a2fa49264f9705e3661db0da963fb8debdb1aedd7dc59debe41fd"
+        "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.6/JohhnySines-Android-v0.1.6.apk",
+        "sha256": "2bd0464e2e5254f4f60541b486c811752cc10b9724455b2fe3dd6668c473e1e6"
       }
     }
   },
   "ios": {
-    "version": "0.1.5",
-    "buildNumber": 6,
-    "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.5/JohhnySines-iOS-v0.1.5.ipa",
-    "sha256": "942542da9e34ddce8045400dae5148dd75950d1bb02b90b60db16e6a7c0176ba",
-    "notes": "- 16 built-in direct-HTTP streaming sources bundled inside the app (zero-setup install-and-stream)\n- Explore works out of the box without a TMDB API key + 1-click Play Now / episode playback\n- Automatic built-in fallback across Add-ons & plugins"
+    "version": "0.1.6",
+    "buildNumber": 7,
+    "url": "https://github.com/sanplawir/johhnysines/releases/download/v0.1.6/JohhnySines-iOS-v0.1.6.ipa",
+    "sha256": "ff10d82d2c98f93c8c138234ba8dd03813298f37485380532a8debc3afcde625",
+    "notes": "- Replaced dead scrapers with 4 live-verified built-in direct-HTTP providers (no Torrentio mixed into 1-click playback)\n- Live reachability verification drops dead/404 links before playback starts and prioritizes Original/English 1080p streams\n- Clean Netflix/OnStream loading screen with an animated progress bar and live percentage until video starts"
   }
 }
