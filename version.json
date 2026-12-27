@@ -1,29 +1,29 @@
 {
     "windows":  {
-                    "version":  "0.1.7",
-                    "buildNumber":  8,
-                    "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.7/JohhnySines-Windows-x64-Setup-0.1.7.exe",
-                    "sha256":  "66ec990d26641cdc6310afd472ac52f9f27c619bfd05d13f7d46277bd6239b3f",
-                    "notes":  "- Resolution-only Quality tab (4K / 1080p / 720p / 480p / 360p) replacing raw sources during built-in direct playback\n- Duration-matched subtitles automatically populated in the Subtitles tab (with Search online kept)\n- Fixed Home page search with live previews and built-in Cinemeta catalog search\n- Clicking a movie now opens its preview and description screen before playback"
+                    "version":  "0.1.8",
+                    "buildNumber":  9,
+                    "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.8/JohhnySines-Windows-x64-Setup-0.1.8.exe",
+                    "sha256":  "7e70d9478f0f14fcde247433b070b57d231e1ab1d23ba61eceb54a531496f2ad",
+                    "notes":  "- Hotfix: resolved LateInitializationError crash when starting playback on built-in movies and series\n- Resolution-only Quality tab (4K / 1080p / 720p / 480p / 360p) replacing raw sources\n- Duration-matched subtitles auto-populated in Subtitles tab (with Search online kept)\n- Fixed Home page search + movie preview screen before playback"
                 },
     "android":  {
-                    "version":  "0.1.7",
-                    "buildNumber":  8,
-                    "notes":  "- Resolution-only Quality tab (4K / 1080p / 720p / 480p / 360p) replacing raw sources during built-in direct playback\n- Duration-matched subtitles automatically populated in the Subtitles tab (with Search online kept)\n- Fixed Home page search with live previews and built-in Cinemeta catalog search\n- Clicking a movie now opens its preview and description screen before playback",
-                    "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.7/JohhnySines-Android-v0.1.7.apk",
-                    "sha256":  "3af82a99918eebe4c85d6c0a6e58ff7747654e9913248029410fd9e82de6d2e8",
+                    "version":  "0.1.8",
+                    "buildNumber":  9,
+                    "notes":  "- Hotfix: resolved LateInitializationError crash when starting playback on built-in movies and series\n- Resolution-only Quality tab (4K / 1080p / 720p / 480p / 360p) replacing raw sources\n- Duration-matched subtitles auto-populated in Subtitles tab (with Search online kept)\n- Fixed Home page search + movie preview screen before playback",
+                    "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.8/JohhnySines-Android-v0.1.8.apk",
+                    "sha256":  "91bfe89a2fba847438ee2b3d1d2d38d4e33bb756e5627dfb05c870b71182a2ce",
                     "apks":  {
                                  "arm64-v8a":  {
-                                                   "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.7/JohhnySines-Android-arm64-v0.1.7.apk",
-                                                   "sha256":  "b25e37b7fd08214a9cb8ba13f6f76fff00ff60d3f30a731db4a0fb7d9e8fd187"
+                                                   "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.8/JohhnySines-Android-arm64-v0.1.8.apk",
+                                                   "sha256":  "047e08d1c79c260ed0ec359712d6e11067cc23348c4bbd0b8f532eba62b4c974"
                                                },
                                  "armeabi-v7a":  {
-                                                     "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.7/JohhnySines-Android-armv7-v0.1.7.apk",
-                                                     "sha256":  "6c858107dc3731acc530739797a5e4a262de0cae13ae2b3785e2bc99727ebc6c"
+                                                     "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.8/JohhnySines-Android-armv7-v0.1.8.apk",
+                                                     "sha256":  "89b34c7f01f05d2f99f7ccf5c886d29c05fbdb38650703a6f12e18cfe7302513"
                                                  },
                                  "universal":  {
-                                                   "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.7/JohhnySines-Android-v0.1.7.apk",
-                                                   "sha256":  "3af82a99918eebe4c85d6c0a6e58ff7747654e9913248029410fd9e82de6d2e8"
+                                                   "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.8/JohhnySines-Android-v0.1.8.apk",
+                                                   "sha256":  "91bfe89a2fba847438ee2b3d1d2d38d4e33bb756e5627dfb05c870b71182a2ce"
                                                }
                              }
                 },
@@ -32,6 +32,6 @@
                 "buildNumber":  8,
                 "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.7/JohhnySines-iOS-v0.1.7.ipa",
                 "sha256":  "7a914fd8495d49b2e376334582b86236d7085fcd217b86d9af9b1d64f511e053",
-                "notes":  "- Resolution-only Quality tab (4K / 1080p / 720p / 480p / 360p) replacing raw sources during built-in direct playback\n- Duration-matched subtitles automatically populated in the Subtitles tab (with Search online kept)\n- Fixed Home page search with live previews and built-in Cinemeta catalog search\n- Clicking a movie now opens its preview and description screen before playback"
+                "notes":  "- Hotfix: resolved LateInitializationError crash when starting playback on built-in movies and series\n- Resolution-only Quality tab (4K / 1080p / 720p / 480p / 360p) replacing raw sources\n- Duration-matched subtitles auto-populated in Subtitles tab (with Search online kept)\n- Fixed Home page search + movie preview screen before playback"
             }
 }
