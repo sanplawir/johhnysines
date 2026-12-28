@@ -1,29 +1,29 @@
 {
     "windows":  {
-                    "version":  "0.1.9",
-                    "buildNumber":  10,
-                    "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.9/JohhnySines-Windows-x64-Setup-0.1.9.exe",
-                    "sha256":  "d46c9e5f36461df78f75a75d777e74d8c2c5d3e4df4b7f4907aa415bd32e0cda",
-                    "notes":  "- Save to Library (Bookmarks) + Custom Playlists (create, rename, delete) across movie & series detail pages and Library -> Playlists\n- Fixed opening bookmarked Cinemeta/TMDB titles from Bookmarks and Playlists\n- Fixed missing cast photos via built-in TMDB fallback key\n- Clickable cast members now open a dedicated Actor / Person profile & browsable filmography screen"
+                    "version":  "0.1.10",
+                    "buildNumber":  11,
+                    "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.10/JohhnySines-Windows-x64-Setup-0.1.10.exe",
+                    "sha256":  "978985152cc774bc0638b50854837c0e1acfb39b59dee9f446aa7e6314211763",
+                    "notes":  "- Fixed systemic 'No streams found.' failures for all users (14s built-in direct provider budget, in-flight probe grace window, never discarding arrived direct streams, TMDB -> Cinemeta fallback, TMDB-blocked Explore fallback)\n- Includes all v0.1.9 features: Bookmarks & Custom Playlists (create, rename, delete), fixed Cast photos, and Actor / Person filmography screen"
                 },
     "android":  {
-                    "version":  "0.1.9",
-                    "buildNumber":  10,
-                    "notes":  "- Save to Library (Bookmarks) + Custom Playlists (create, rename, delete) across movie & series detail pages and Library -> Playlists\n- Fixed opening bookmarked Cinemeta/TMDB titles from Bookmarks and Playlists\n- Fixed missing cast photos via built-in TMDB fallback key\n- Clickable cast members now open a dedicated Actor / Person profile & browsable filmography screen",
-                    "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.9/JohhnySines-Android-v0.1.9.apk",
-                    "sha256":  "8926ebc474a2bae9a2bcef0514a212f67f88ed430ad4bea64a15101950920d07",
+                    "version":  "0.1.10",
+                    "buildNumber":  11,
+                    "notes":  "- Fixed systemic 'No streams found.' failures for all users (14s built-in direct provider budget, in-flight probe grace window, never discarding arrived direct streams, TMDB -> Cinemeta fallback, TMDB-blocked Explore fallback)\n- Includes all v0.1.9 features: Bookmarks & Custom Playlists (create, rename, delete), fixed Cast photos, and Actor / Person filmography screen",
+                    "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.10/JohhnySines-Android-v0.1.10.apk",
+                    "sha256":  "1b2a4ad00fac093f2b563b8b04f68c1158353bd32a400d642f4cffd2f7383316",
                     "apks":  {
                                  "arm64-v8a":  {
-                                                   "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.9/JohhnySines-Android-arm64-v0.1.9.apk",
-                                                   "sha256":  "597393854e548847291309527291b926718d8f512d5fc0beee565c9ba3274828"
+                                                   "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.10/JohhnySines-Android-arm64-v0.1.10.apk",
+                                                   "sha256":  "af0754db4b18fe861d83f4aa4d5c829f1b97f716fb84d80c968fbd018a9dcb78"
                                                },
                                  "armeabi-v7a":  {
-                                                     "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.9/JohhnySines-Android-armv7-v0.1.9.apk",
-                                                     "sha256":  "4bfaa9fad8f29339c00e6433efee6c4ce8e2208db7e2cf84d980605b45f6ec7d"
+                                                     "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.10/JohhnySines-Android-armv7-v0.1.10.apk",
+                                                     "sha256":  "e36253a2a6cdd60c7a1a61c4cfa7e2098a6885eed96d20517b392cf4a3b12636"
                                                  },
                                  "universal":  {
-                                                   "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.9/JohhnySines-Android-v0.1.9.apk",
-                                                   "sha256":  "8926ebc474a2bae9a2bcef0514a212f67f88ed430ad4bea64a15101950920d07"
+                                                   "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.10/JohhnySines-Android-v0.1.10.apk",
+                                                   "sha256":  "1b2a4ad00fac093f2b563b8b04f68c1158353bd32a400d642f4cffd2f7383316"
                                                }
                              }
                 },
