@@ -1,29 +1,29 @@
 {
     "windows":  {
-                    "version":  "0.1.8",
-                    "buildNumber":  9,
-                    "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.8/JohhnySines-Windows-x64-Setup-0.1.8.exe",
-                    "sha256":  "7e70d9478f0f14fcde247433b070b57d231e1ab1d23ba61eceb54a531496f2ad",
-                    "notes":  "- Hotfix: resolved LateInitializationError crash when starting playback on built-in movies and series\n- Resolution-only Quality tab (4K / 1080p / 720p / 480p / 360p) replacing raw sources\n- Duration-matched subtitles auto-populated in Subtitles tab (with Search online kept)\n- Fixed Home page search + movie preview screen before playback"
+                    "version":  "0.1.9",
+                    "buildNumber":  10,
+                    "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.9/JohhnySines-Windows-x64-Setup-0.1.9.exe",
+                    "sha256":  "d46c9e5f36461df78f75a75d777e74d8c2c5d3e4df4b7f4907aa415bd32e0cda",
+                    "notes":  "- Save to Library (Bookmarks) + Custom Playlists (create, rename, delete) across movie & series detail pages and Library -> Playlists\n- Fixed opening bookmarked Cinemeta/TMDB titles from Bookmarks and Playlists\n- Fixed missing cast photos via built-in TMDB fallback key\n- Clickable cast members now open a dedicated Actor / Person profile & browsable filmography screen"
                 },
     "android":  {
-                    "version":  "0.1.8",
-                    "buildNumber":  9,
-                    "notes":  "- Hotfix: resolved LateInitializationError crash when starting playback on built-in movies and series\n- Resolution-only Quality tab (4K / 1080p / 720p / 480p / 360p) replacing raw sources\n- Duration-matched subtitles auto-populated in Subtitles tab (with Search online kept)\n- Fixed Home page search + movie preview screen before playback",
-                    "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.8/JohhnySines-Android-v0.1.8.apk",
-                    "sha256":  "91bfe89a2fba847438ee2b3d1d2d38d4e33bb756e5627dfb05c870b71182a2ce",
+                    "version":  "0.1.9",
+                    "buildNumber":  10,
+                    "notes":  "- Save to Library (Bookmarks) + Custom Playlists (create, rename, delete) across movie & series detail pages and Library -> Playlists\n- Fixed opening bookmarked Cinemeta/TMDB titles from Bookmarks and Playlists\n- Fixed missing cast photos via built-in TMDB fallback key\n- Clickable cast members now open a dedicated Actor / Person profile & browsable filmography screen",
+                    "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.9/JohhnySines-Android-v0.1.9.apk",
+                    "sha256":  "8926ebc474a2bae9a2bcef0514a212f67f88ed430ad4bea64a15101950920d07",
                     "apks":  {
                                  "arm64-v8a":  {
-                                                   "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.8/JohhnySines-Android-arm64-v0.1.8.apk",
-                                                   "sha256":  "047e08d1c79c260ed0ec359712d6e11067cc23348c4bbd0b8f532eba62b4c974"
+                                                   "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.9/JohhnySines-Android-arm64-v0.1.9.apk",
+                                                   "sha256":  "597393854e548847291309527291b926718d8f512d5fc0beee565c9ba3274828"
                                                },
                                  "armeabi-v7a":  {
-                                                     "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.8/JohhnySines-Android-armv7-v0.1.8.apk",
-                                                     "sha256":  "89b34c7f01f05d2f99f7ccf5c886d29c05fbdb38650703a6f12e18cfe7302513"
+                                                     "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.9/JohhnySines-Android-armv7-v0.1.9.apk",
+                                                     "sha256":  "4bfaa9fad8f29339c00e6433efee6c4ce8e2208db7e2cf84d980605b45f6ec7d"
                                                  },
                                  "universal":  {
-                                                   "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.8/JohhnySines-Android-v0.1.8.apk",
-                                                   "sha256":  "91bfe89a2fba847438ee2b3d1d2d38d4e33bb756e5627dfb05c870b71182a2ce"
+                                                   "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.9/JohhnySines-Android-v0.1.9.apk",
+                                                   "sha256":  "8926ebc474a2bae9a2bcef0514a212f67f88ed430ad4bea64a15101950920d07"
                                                }
                              }
                 },
