@@ -1,29 +1,29 @@
 {
     "windows":  {
-                    "version":  "0.1.10",
-                    "buildNumber":  11,
-                    "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.10/JohhnySines-Windows-x64-Setup-0.1.10.exe",
-                    "sha256":  "978985152cc774bc0638b50854837c0e1acfb39b59dee9f446aa7e6314211763",
-                    "notes":  "- Fixed systemic 'No streams found.' failures for all users (14s built-in direct provider budget, in-flight probe grace window, never discarding arrived direct streams, TMDB -> Cinemeta fallback, TMDB-blocked Explore fallback)\n- Includes all v0.1.9 features: Bookmarks & Custom Playlists (create, rename, delete), fixed Cast photos, and Actor / Person filmography screen"
+                    "version":  "0.1.11",
+                    "buildNumber":  12,
+                    "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.11/JohhnySines-Windows-x64-Setup-0.1.11.exe",
+                    "sha256":  "e413b77e7d885a2df0cdf05a5dbcc7173c726d6ebea02d9cb3f7067b5b84e442",
+                    "notes":  "- Multi-addon Choose Source picker: pick Built-in Direct, All Add-ons, or any individual installed add-on (Torrentio, CineStream, MediaFusion, etc.) right from the player failure screen or Sources tab\n- Fixed add-on & Torrentio black-screen playback on Windows and Android/Android TV (trackerless magnet fallback trackers, non-video file protection, safe TorrServer preload caps, deprioritizing unplayable 8K/Dolby Vision/4K REMUX, desktop late-frame-drop prevention + compat decoder retry, Android true software decode fallback, and immediate failover when zero video frames render)"
                 },
     "android":  {
-                    "version":  "0.1.10",
-                    "buildNumber":  11,
-                    "notes":  "- Fixed systemic 'No streams found.' failures for all users (14s built-in direct provider budget, in-flight probe grace window, never discarding arrived direct streams, TMDB -> Cinemeta fallback, TMDB-blocked Explore fallback)\n- Includes all v0.1.9 features: Bookmarks & Custom Playlists (create, rename, delete), fixed Cast photos, and Actor / Person filmography screen",
-                    "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.10/JohhnySines-Android-v0.1.10.apk",
-                    "sha256":  "1b2a4ad00fac093f2b563b8b04f68c1158353bd32a400d642f4cffd2f7383316",
+                    "version":  "0.1.11",
+                    "buildNumber":  12,
+                    "notes":  "- Multi-addon Choose Source picker: pick Built-in Direct, All Add-ons, or any individual installed add-on (Torrentio, CineStream, MediaFusion, etc.) right from the player failure screen or Sources tab\n- Fixed add-on & Torrentio black-screen playback on Windows and Android/Android TV (trackerless magnet fallback trackers, non-video file protection, safe TorrServer preload caps, deprioritizing unplayable 8K/Dolby Vision/4K REMUX, desktop late-frame-drop prevention + compat decoder retry, Android true software decode fallback, and immediate failover when zero video frames render)",
+                    "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.11/JohhnySines-Android-v0.1.11.apk",
+                    "sha256":  "30594bc4d27a98c906358c84f3f1579dfbba69c43caf57d6ba5c0810f141f0f6",
                     "apks":  {
                                  "arm64-v8a":  {
-                                                   "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.10/JohhnySines-Android-arm64-v0.1.10.apk",
-                                                   "sha256":  "af0754db4b18fe861d83f4aa4d5c829f1b97f716fb84d80c968fbd018a9dcb78"
+                                                   "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.11/JohhnySines-Android-arm64-v0.1.11.apk",
+                                                   "sha256":  "5070064c633ec35721e10d312a60f7da4721ce0d95a5bc34536b11fc430c4a13"
                                                },
                                  "armeabi-v7a":  {
-                                                     "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.10/JohhnySines-Android-armv7-v0.1.10.apk",
-                                                     "sha256":  "e36253a2a6cdd60c7a1a61c4cfa7e2098a6885eed96d20517b392cf4a3b12636"
+                                                     "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.11/JohhnySines-Android-armv7-v0.1.11.apk",
+                                                     "sha256":  "0b9d4132e0e0990575a4131f4c1ff3e19bb7b12773ea260d839bb8150d3683bb"
                                                  },
                                  "universal":  {
-                                                   "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.10/JohhnySines-Android-v0.1.10.apk",
-                                                   "sha256":  "1b2a4ad00fac093f2b563b8b04f68c1158353bd32a400d642f4cffd2f7383316"
+                                                   "url":  "https://github.com/sanplawir/johhnysines/releases/download/v0.1.11/JohhnySines-Android-v0.1.11.apk",
+                                                   "sha256":  "30594bc4d27a98c906358c84f3f1579dfbba69c43caf57d6ba5c0810f141f0f6"
                                                }
                              }
                 },
